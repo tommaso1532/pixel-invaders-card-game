@@ -1,4 +1,5 @@
 # Pixel Invaders
+<img width="869" height="549" alt="Cover" src="https://github.com/user-attachments/assets/c1ab3777-1c29-4287-a475-d68440fa2a8b" />
 
 A Space Invaders-style arcade game embedded in a compact, Figma-designed card UI. Built with React, TypeScript, and Tailwind CSS.
 
